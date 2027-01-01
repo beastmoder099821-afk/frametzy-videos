@@ -1,0 +1,15 @@
+# public repo: finished videos and covers only
+*.wav
+*.flac
+*.onnx
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.mcpb
+.env
+.env.*
+voices/
+models/
+cache/
+settings.json
